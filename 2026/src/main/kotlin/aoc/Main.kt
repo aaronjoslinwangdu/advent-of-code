@@ -2,12 +2,14 @@ package aoc
 
 import aoc.solutions.Day01
 import aoc.solutions.Day02
+import aoc.solutions.Day03
 import aoc.solutions.Solution
 import java.io.File
 
 val solutions = sortedMapOf<Int, Solution>(
     1 to Day01(),
     2 to Day02(),
+    3 to Day03(),
 )
 
 sealed interface Choice {
