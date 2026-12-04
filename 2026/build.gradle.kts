@@ -19,6 +19,6 @@ tasks.named<JavaExec>("run") {
   standardInput = System.`in`
 }
 
-tasks.register<GenerateSolutionFile>("gen") {
+tasks.register<GenerateDay>("gen") {
   outputDir = layout.projectDirectory.dir("src/main/kotlin/aoc/solutions")
 }
