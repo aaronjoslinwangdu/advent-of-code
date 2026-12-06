@@ -4,6 +4,7 @@ import aoc.solutions.Day01
 import aoc.solutions.Day02
 import aoc.solutions.Day03
 import aoc.solutions.Day04
+import aoc.solutions.Day05
 
 import aoc.solutions.Solution
 
@@ -17,6 +18,7 @@ class Registry {
              "02" to Day02(),
              "03" to Day03(),
              "04" to Day04(),
+             "05" to Day05(),
         )
     }
 }
